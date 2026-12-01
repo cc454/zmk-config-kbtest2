@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        side: [left]
+        side: [left, right]
     container:
       image: docker.io/zmkfirmware/zmk-build-arm:4.1
     steps:
